@@ -1,0 +1,13 @@
+{
+  "name": "handled-personalizer-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for AI cold email personalization",
+  "main": "server.js",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@supabase/supabase-js": "^2.49.0",
+    "stripe": "^17.0.0"
+  }
+}
